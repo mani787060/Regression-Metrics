@@ -345,15 +345,6 @@ This project explores four important metrics — MAE, MSE, RMSE, and R² Score �
 
 By understanding these metrics, we can evaluate prediction errors more effectively, compare regression models, and make better decisions when selecting and improving machine learning algorithms.
 
-## 👨‍💻 Author
-
-**Mani Ratan**
-
-B.Tech | Computer Science and Engineering (AI & Data Science)
-
-- GitHub: [mani787060](https://github.com/mani787060)
-- LinkedIn: [Mani Ratan](https://linkedin.com/in/mani-ratan-159963289)
-
 ---
 
 ⭐ If you find this project useful, consider giving the repository a star!
