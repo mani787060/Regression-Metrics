@@ -64,7 +64,7 @@ Where:
 
 A good evaluation process helps identify model weaknesses and determine whether a model is suitable for a particular prediction task.
 
-## 📖 Regression Metrics Covered
+## Regression Metrics Covered
 
 ### 1. Mean Absolute Error (MAE)
 
@@ -186,7 +186,7 @@ Importantly, a high R² does not automatically mean that prediction errors are s
 
 When RMSE is substantially larger than MAE, it can indicate that some larger prediction errors are affecting the model.
 
-## ⚙️ Project Implementation Workflow
+## Project Implementation Workflow
 
 ### Step 1: Import Required Libraries
 
